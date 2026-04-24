@@ -680,8 +680,8 @@ body {
 
     /* Header */
     .navbar-inner { flex-direction: row; padding: 0 1rem; }
-    .nav-links { display: none; } /* hide nav links to avoid overflow; brand stays visible */
-
+    .nav-links { gap: 0.5rem; }
+    .nav-links > a.nav-item, .nav-links > .nav-divider { display: none; } /* keep team button visible */
     /* Hero */
     .hero-deep { padding: 2.5rem 1rem 1.5rem; }
     .hero-grid { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
