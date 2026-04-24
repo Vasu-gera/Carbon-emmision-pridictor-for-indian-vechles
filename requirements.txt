@@ -2,6 +2,7 @@ flask
 pandas
 numpy
 joblib
+gunicorn
 scikit-learn
 xgboost
 lightgbm

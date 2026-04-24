@@ -52,6 +52,22 @@ Since predicting CO2 emissions is a **Regression** task (predicting a continuous
 5. **Access the platform:**
    Open your web browser and navigate to `http://127.0.0.1:8000` (or `http://localhost:8000`).
 
+## 🌐 Deploy on Render
+
+This project is set up to run on Render as a Python web service.
+
+1. **Push the repo to GitHub** if it is not already there.
+2. **Log in to Render** and click **New +** → **Web Service**.
+3. **Connect this GitHub repository**.
+4. Render should detect the configuration in [render.yaml](render.yaml).
+5. Deploy the service.
+
+The app starts with `gunicorn app:app`, and the trained model is loaded from the repository root, so your own model file works as long as these files stay committed:
+* `best_indian_co2_model.sav`
+* `model_metadata.json`
+
+If you replace the model later, commit the new `.sav` file and matching metadata file, then redeploy on Render.
+
 ## 📂 Repository Structure
 * `app.py` - Main Flask application handling API routing and model inference.
 * `train_indian_model.py` - Script used to train the XGBoost model on the Indian dataset.
