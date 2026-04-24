@@ -1,0 +1,18 @@
+Model Performance Metrics
+
+Linear Regression Results
+R2 Score: 0.8785
+Mean Squared Error: 438.5052
+
+------------------------------
+
+DECISION TREE REGRESSOR RESULTS
+R2 Score: 0.9633
+MSE: 132.5721
+------------------------------
+
+RANDOM FOREST REGRESSOR RESULTS
+R2 Score: 0.9701
+MSE: 108.0077
+------------------------------
+

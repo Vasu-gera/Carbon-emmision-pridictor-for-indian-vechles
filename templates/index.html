@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPredict (Beta) | Carbon Decision Support</title>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="theme-night">
+
+    <!-- Global Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="header-glass">
+        <div class="navbar-inner">
+            <div class="brand-block">
+                <img src="/static/logo_premium.png" alt="Logo" class="logo-asset">
+                <span class="brand-text">EcoPredict</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item">Platform</a>
+                <a href="#predictor" class="nav-item">Inference</a>
+                <a href="#history" class="nav-item">Archive</a>
+                <div class="nav-divider"></div>
+                <div class="team-dropdown-wrap" id="team-dropdown-wrap">
+                    <button class="btn-team" id="team-btn" aria-expanded="false" aria-haspopup="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        Created by
+                    </button>
+                    <div class="team-panel card-glass" id="team-panel" role="menu" aria-hidden="true">
+                        <p class="team-panel-label">2nd Year</p>
+                        <ul class="team-list">
+                            <li class="team-member">
+                                <span class="team-avatar">VG</span>
+                                <div><span class="team-name">Vasu Gera</span><span class="team-roll">24BCS10027</span></div>
+                            </li>
+                            <li class="team-member">
+                                <span class="team-avatar">RI</span>
+                                <div><span class="team-name">Rishti</span><span class="team-roll">24BCS10034</span></div>
+                            </li>
+                            <li class="team-member">
+                                <span class="team-avatar">SI</span>
+                                <div><span class="team-name">Simran</span><span class="team-roll">24BCS10767</span></div>
+                            </li>
+                            <li class="team-member">
+                                <span class="team-avatar">AM</span>
+                                <div><span class="team-name">Abhishek Mishra</span><span class="team-roll">24BCS12329</span></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-deep">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="pill-label">Inference Engine: XGBoost v2.1.4</div>
+                    <h1 class="hero-title">Precision Carbon<br><span class="glow-text">Intelligence.</span></h1>
+                    <p class="hero-description">Advanced machine learning designed for the Indian automotive sector. Scientifically validated metrics with R² = 0.9998 accuracy.</p>
+                    <div class="hero-cta-group">
+                        <a href="#predictor" class="btn-glow">Launch Predictor</a>
+                        <a href="https://github.com/Vasu-gera/Carbon-emmision-pridictor-for-indian-vechles" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.184 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.847-2.338 4.695-4.566 4.944.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.579.688.481C19.138 20.2 22 16.447 22 12.021 22 6.484 17.523 2 12 2z"/></svg>
+                                View on GitHub
+                            </a>
+                    </div>
+                </div>
+                <!-- Premium Asset Container -->
+                <div class="hero-visual-container">
+                    <div class="visual-wrapper">
+                        <img src="/static/hero_premium.png" alt="Environmental Intelligence" class="hero-visual-img">
+                        <div class="visual-glow"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Stats Bar -->
+            <div class="stats-ticker card-glass">
+                <div class="stat-cell">
+                    <span class="stat-label">Model Accuracy</span>
+                    <span class="stat-data">99.98% R²</span>
+                </div>
+                <div class="stat-cell">
+                    <span class="stat-label">Validation Set</span>
+                    <span class="stat-data">10,000 Rows</span>
+                </div>
+                <div class="stat-cell">
+                    <span class="stat-label">Grid Factor (Avg)</span>
+                    <span class="stat-data">0.6893 kg/kWh</span>
+                </div>
+                <div class="stat-cell">
+                    <span class="stat-label">Latency</span>
+                    <span class="stat-data">< 12ms</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Predictor Main Module -->
+        <section id="predictor" class="predictor-module">
+            <div class="module-header text-center">
+                <h2 class="module-title">Carbon Configurator</h2>
+                <p class="module-subtitle">Refine vehicle parameters to generate high-fidelity emission estimates.</p>
+            </div>
+
+            <div class="module-grid">
+                <!-- Parameters Card -->
+                <div class="panel-card card-glass">
+                    <div class="panel-header">
+                        <h3 class="panel-title">Vehicle Specifications</h3>
+                        <p class="panel-desc">All fields processed via normalized inference.</p>
+                    </div>
+                    
+                    <form id="emissions-form" class="config-form">
+                        <div class="config-grid">
+                            <div class="field-pair">
+                                <label>Vehicle Class</label>
+                                <select id="vehicle_type" class="form-control">
+                                    {% for v in vehicle_types %}<option>{{ v }}</option>{% endfor %}
+                                </select>
+                            </div>
+                            <div class="field-pair">
+                                <label>Energy Source</label>
+                                <select id="fuel_type" class="form-control">
+                                    {% for f in fuel_types %}<option>{{ f }}</option>{% endfor %}
+                                </select>
+                            </div>
+                            <div class="field-pair">
+                                <label>Primary Environment</label>
+                                <select id="road_type" class="form-control">
+                                    {% for r in road_types %}<option>{{ r }}</option>{% endfor %}
+                                </select>
+                            </div>
+                            <div class="field-pair">
+                                <label>Congestion Level</label>
+                                <select id="traffic_conditions" class="form-control">
+                                    {% for t in traffic_types %}<option>{{ t }}</option>{% endfor %}
+                                </select>
+                            </div>
+                            <div id="state-container" class="field-pair full-column" style="display: none;">
+                                <label>Geographical Vector (State Factor)</label>
+                                <select id="state" class="form-control">
+                                    {% for s in states %}<option>{{ s }}</option>{% endfor %}
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="ranges-block">
+                            <div class="range-field">
+                                <div class="range-header">
+                                    <label>Distance Vector</label>
+                                    <span id="dist-val" class="range-display">20 km</span>
+                                </div>
+                                <input type="range" id="distance_km" min="1" max="500" step="1" value="20" class="range-input">
+                            </div>
+
+                            <div class="range-row">
+                                <div class="range-field">
+                                    <div class="range-header">
+                                        <label>Dispersion (L)</label>
+                                        <span id="engine-val" class="range-display">2.0 L</span>
+                                    </div>
+                                    <input type="range" id="engine_size" min="0.5" max="8.0" step="0.1" value="2.0" class="range-input">
+                                </div>
+                                <div class="range-field">
+                                    <div class="range-header">
+                                        <label>Vehicle Life</label>
+                                        <span id="age-val" class="range-display">5 yrs</span>
+                                    </div>
+                                    <input type="range" id="age_of_vehicle" min="0" max="30" step="1" value="5" class="range-input">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="btn-action">
+                            <span class="btn-content">Execute Prediction Engine</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Insights Module -->
+                <div id="insights" class="insights-stack">
+                    <div class="panel-card card-output card-glass">
+                        <div class="output-header">
+                            <span class="output-label">Predicted Carbon Output</span>
+                            <div class="output-main">
+                                <h1 id="co2-result" class="output-value">--</h1>
+                                <span class="output-unit">kg CO₂</span>
+                            </div>
+                            <p class="panel-desc" style="margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                                <strong>What does this mean?</strong> This is your <em>Predicted Carbon Output</em>—the total estimated weight of carbon dioxide released into the atmosphere for this specific journey. 
+                                <br><br>
+                                <strong>Why is it harmful?</strong> CO₂ is a greenhouse gas that traps heat in the atmosphere, driving climate change, extreme weather, and air pollution. For context, just 1 kg of CO₂ takes up the volume of a 500-liter refrigerator. Lowering this number is essential for a healthier planet!
+                            </p>
+                        </div>
+                        <div id="breakdown-details" class="output-chips">
+                            <!-- Chips here -->
+                        </div>
+                    </div>
+
+                    <div class="viz-row">
+                        <div class="panel-card card-mini card-glass">
+                            <h4 class="mini-title">Grade Rating</h4>
+                            <div class="gauge-box">
+                                <canvas id="ecoGauge"></canvas>
+                                <div id="eco-score-text" class="gauge-label">--</div>
+                            </div>
+                        </div>
+                        <div class="panel-card card-mini card-glass">
+                            <h4 class="mini-title">National Benchmark</h4>
+                            <div class="chart-box">
+                                <canvas id="comparisonChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Archive Section -->
+        <section id="history" class="archive-section">
+            <div class="container-mid">
+                <div class="archive-header">
+                    <div class="header-left">
+                        <h3 class="archive-title">Prediction Archive</h3>
+                        <p class="archive-subtitle">Local temporal storage of previous calculations.</p>
+                    </div>
+                    <button id="clear-history" class="btn-archive-clear">Clear Archive</button>
+                </div>
+                <div id="history-container" class="archive-grid">
+                    <!-- History here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ── Custom Confirm Modal ── -->
+    <div id="confirm-modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-box card-glass" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>
+                    <line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/>
+                </svg>
+            </div>
+            <h3 id="modal-title" class="modal-title">Clear Archive?</h3>
+            <p class="modal-desc">This will permanently delete all saved prediction records from your browser. This action cannot be undone.</p>
+            <div class="modal-actions">
+                <button id="modal-cancel" class="modal-btn modal-btn-cancel">Keep Records</button>
+                <button id="modal-confirm" class="modal-btn modal-btn-delete">Delete All</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-deep">
+        <div class="footer-inner">
+            <div class="footer-info">
+                <div class="brand-block">
+                    <img src="/static/logo_premium.png" alt="Logo" class="logo-asset" style="height:20px;">
+                    <span class="brand-text">EcoPredict</span>
+                </div>
+                <p>Towards standardized carbon decision support for Indian mobility. Built with XGBoost and NITI Aayog Data Portals.</p>
+            </div>
+            <div class="footer-legal">
+                <span>&copy; 2026 EcoPredict Platform.</span>
+                <nav class="footer-nav">
+                    <a href="#">Methodology</a>
+                    <a href="#">Open Data</a>
+                    <a href="#">Security</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

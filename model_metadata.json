@@ -1,0 +1,91 @@
+{
+  "categorical_features": [
+    "Vehicle Type",
+    "Fuel Type",
+    "Road Type",
+    "Traffic Conditions",
+    "State"
+  ],
+  "numeric_features": [
+    "Engine Size",
+    "Age of Vehicle",
+    "Mileage",
+    "Speed",
+    "Acceleration",
+    "Temperature",
+    "Humidity",
+    "Wind Speed",
+    "Air Pressure",
+    "Distance_km",
+    "Fuel_Used_Liters",
+    "Electricity_kWh",
+    "Fuel_Efficiency",
+    "Adjusted_Fuel_Used",
+    "State_Emission_Factor",
+    "National_Elec_Emission_Gg"
+  ],
+  "all_features": [
+    "Vehicle Type",
+    "Fuel Type",
+    "Road Type",
+    "Traffic Conditions",
+    "State",
+    "Engine Size",
+    "Age of Vehicle",
+    "Mileage",
+    "Speed",
+    "Acceleration",
+    "Temperature",
+    "Humidity",
+    "Wind Speed",
+    "Air Pressure",
+    "Distance_km",
+    "Fuel_Used_Liters",
+    "Electricity_kWh",
+    "Fuel_Efficiency",
+    "Adjusted_Fuel_Used",
+    "State_Emission_Factor",
+    "National_Elec_Emission_Gg"
+  ],
+  "best_model": "XGBoost",
+  "r2": 0.9997579929342745,
+  "grid_emission_factor": 0.6893420203064595,
+  "national_elec_emission_gg": 1171623.55,
+  "state_factors": {
+    "Maharashtra": 0.6592,
+    "Tamil Nadu": 0.7975,
+    "Uttar Pradesh": 0.745,
+    "Gujarat": 0.713,
+    "Rajasthan": 0.6068,
+    "Karnataka": 0.6068,
+    "West Bengal": 0.5833,
+    "Madhya Pradesh": 0.7772,
+    "Bihar": 0.7136,
+    "Andhra Pradesh": 0.7393,
+    "Telangana": 0.5743,
+    "Delhi": 0.8021,
+    "Punjab": 0.7691,
+    "Haryana": 0.6203,
+    "Kerala": 0.613
+  },
+  "efficiency_map": {
+    "Petrol": 15.0,
+    "Diesel": 18.0,
+    "CNG": 22.0,
+    "Hybrid": 20.0,
+    "LPG": 16.0
+  },
+  "fuel_co2_factor": {
+    "Petrol": 2.31,
+    "Diesel": 2.68,
+    "CNG": 1.78,
+    "Hybrid": 2.1,
+    "LPG": 1.63,
+    "Electric": 0.0
+  },
+  "traffic_map": {
+    "Low": 1.0,
+    "Moderate": 1.15,
+    "Heavy": 1.35
+  }
+}

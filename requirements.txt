@@ -1,0 +1,10 @@
+flask
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+lightgbm
+openpyxl
+jinja2
+python-dateutil
