@@ -1,14 +1,22 @@
+from pathlib import Path
+
 from flask import Flask, request, jsonify, render_template
 import pandas as pd
 import numpy as np
 import joblib
 import json
 
-app = Flask(__name__)
+BASE_DIR = Path(__file__).resolve().parent
+
+app = Flask(
+    __name__,
+    template_folder=str(BASE_DIR / "templates"),
+    static_folder=str(BASE_DIR / "static"),
+)
 
 # Load model and metadata once at startup
-model = joblib.load("best_indian_co2_model.sav")
-with open("model_metadata.json") as f:
+model = joblib.load(BASE_DIR / "best_indian_co2_model.sav")
+with open(BASE_DIR / "model_metadata.json", encoding="utf-8") as f:
     META = json.load(f)
 
 GRID_EF            = META["grid_emission_factor"]
